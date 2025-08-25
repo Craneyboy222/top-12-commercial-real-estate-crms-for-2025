@@ -1,0 +1,40 @@
+/* Utility styles */
+.text-center {
+  @apply text-center;
+}
+
+.flex {
+  @apply flex;
+}
+
+.flex-col {
+  @apply flex-col;
+}
+
+.items-center {
+  @apply items-center;
+}
+
+.justify-center {
+  @apply justify-center;
+}
+
+.hidden {
+  @apply hidden;
+}
+
+.block {
+  @apply block;
+}
+
+.mt-4 {
+  @apply mt-4;
+}
+
+.mb-4 {
+  @apply mb-4;
+}
+
+.p-4 {
+  @apply p-4;
+}

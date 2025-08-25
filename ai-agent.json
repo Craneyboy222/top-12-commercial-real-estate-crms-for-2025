@@ -1,0 +1,9 @@
+{
+  "agentName": "CRMAgent",
+  "description": "Assists with CRM recommendations based on user preferences and data.",
+  "capabilities": {
+    "naturalLanguageProcessing": true,
+    "dataAnalysis": true,
+    "recommendationEngine": true
+  }
+}

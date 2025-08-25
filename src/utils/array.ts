@@ -1,0 +1,1 @@
+export const uniqueArray = (arr: any[]) => Array.from(new Set(arr));

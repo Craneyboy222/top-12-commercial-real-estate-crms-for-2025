@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboards
+  namespace: monitoring
+data:
+  custom-dashboard.json: |
+    {
+      "dashboard": {
+        "id": null,
+        "title": "CRM App Dashboard",
+        "panels": [
+          {
+            "type": "graph",
+            "title": "CPU Usage",
+            "targets": [
+              {
+                "expr": "sum(rate(container_cpu_usage_seconds_total{namespace='default'}[5m]))",
+                "interval": ""
+              }
+            ],
+            "datasource": null
+          }
+        ]
+      }
+    }

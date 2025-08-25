@@ -1,0 +1,24 @@
+load_balancer:
+  type: application
+  instances: auto-scaled
+  health_check_path: '/health'
+
+cdn:
+  provider: aws_cloudfront
+  cache_control: 'max-age=31536000, public'
+
+performance_monitoring:
+  provider: new_relic
+  alerts:
+    - condition: 'response_time > 500'
+      action: 'notify'
+
+performance_testing:
+  tool: 'k6'
+  scenarios:
+    - name: 'load_test'
+      executor: 'ramping-vus'
+      startVUs: 0
+      stages:
+        - duration: '5m'
+          target: 1000
